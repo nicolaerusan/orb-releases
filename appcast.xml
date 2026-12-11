@@ -6,6 +6,19 @@
     <description>Updates for Orb</description>
     <language>en</language>
     <item>
+      <title>Orb 0.1.0-beta.15</title>
+      <pubDate>Fri, 11 Dec 2026 23:05:42 GMT</pubDate>
+      <sparkle:version>202612112304</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>Recordings you've uploaded now show a cloud icon in the sidebar.</li>
+<li>An open cloud recording has an "In the cloud" bar where you can switch between Private and Anyone with link, and open its page.</li>
+<li>Interactive mode uses OpenAI's newer GPT-Live 1.1 voice model, and screen answers gain a "Deepest" option.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/nicolaerusan/orb-releases/releases/download/v0.1.0-beta.15/Orb-0.1.0-beta.15.dmg" length="3529170" type="application/octet-stream" sparkle:edSignature="KGIzWNNwjZSgzYs1EqSMo36oQwB9MM+mvGOJwPJBaBh/XPB98kuYldja+PqKerZJbfvwghEj9KfJCweszUSTCg=="/>
+    </item>
+    <item>
       <title>Orb 0.1.0-beta.14</title>
       <pubDate>Fri, 11 Dec 2026 02:51:02 GMT</pubDate>
       <sparkle:version>202612110249</sparkle:version>
