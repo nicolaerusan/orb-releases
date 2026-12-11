@@ -6,6 +6,21 @@
     <description>Updates for Orb</description>
     <language>en</language>
     <item>
+      <title>Orb 0.1.0-beta.14</title>
+      <pubDate>Fri, 11 Dec 2026 02:51:02 GMT</pubDate>
+      <sparkle:version>202612110249</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>New Upload to cloud switch in the menu bar panel. Turn it on and Orb uploads each recording to Orb Cloud when it finishes, for plain and interactive recordings. It stays on between launches.</li>
+<li>Recordings that are only on this Mac now show Copy local link and Upload to cloud.</li>
+<li>If you're signed out, either one opens sign-in and carries on when it finishes. Sharing signs in with Google, and uploads are private until you share them.</li>
+<li>The agent prompt names the recording even when you copy it early or before it has a title.</li>
+<li>The setup screen no longer uses CPU while idle.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/nicolaerusan/orb-releases/releases/download/v0.1.0-beta.14/Orb-0.1.0-beta.14.dmg" length="3516050" type="application/octet-stream" sparkle:edSignature="EUZktWYcSjE+vWF+w6WEB8G8Fu39dKNYUyFzn/HP6BtFrBVofDoORzeqA06o6uAXBHtwhWB+bYyzzkgV+i3GDg=="/>
+    </item>
+    <item>
       <title>Orb 0.1.0-beta.13</title>
       <pubDate>Thu, 19 Nov 2026 15:46:36 GMT</pubDate>
       <sparkle:version>202611191544</sparkle:version>
