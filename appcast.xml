@@ -6,6 +6,15 @@
     <description>Updates for Orb</description>
     <language>en</language>
     <item>
+      <title>Orb 0.1.0-beta.16</title>
+      <pubDate>Tue, 15 Dec 2026 21:43:31 GMT</pubDate>
+      <sparkle:version>202612152141</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The Upload button now shows how far along an upload is ("Uploading 42%") with a progress fill, then "Creating link…" while the share link is made. The buttons under a recording are also drawn to line up with each other.</p>]]></description>
+      <enclosure url="https://github.com/nicolaerusan/orb-releases/releases/download/v0.1.0-beta.16/Orb-0.1.0-beta.16.dmg" length="3535009" type="application/octet-stream" sparkle:edSignature="4vsjHYkFQPfnhQZ+IO0Q425wCQ8P1bhMQnpOwhENJ/WBw7+hzespeY4L64fcX4iocIGFD+B4iORSD8lLULa/CQ=="/>
+    </item>
+    <item>
       <title>Orb 0.1.0-beta.15</title>
       <pubDate>Fri, 11 Dec 2026 23:05:42 GMT</pubDate>
       <sparkle:version>202612112304</sparkle:version>
