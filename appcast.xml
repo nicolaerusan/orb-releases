@@ -6,6 +6,19 @@
     <description>Updates for Orb</description>
     <language>en</language>
     <item>
+      <title>Orb 0.1.0-beta.17</title>
+      <pubDate>Wed, 16 Dec 2026 01:09:19 GMT</pubDate>
+      <sparkle:version>202612160108</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.17</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>Edit a recording’s title with the pencil on your Mac or the web. Your existing link stays the same.</li>
+<li>Open or copy the private cloud link as soon as the upload starts. Follow progress on your Mac and in the browser. The player appears automatically when the video is ready.</li>
+<li>Choose Delete Recording from the ⋯ menu to move the local copy to Trash, permanently delete the cloud copy, or do both. Deleting on the web leaves your Mac copy in place.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/nicolaerusan/orb-releases/releases/download/v0.1.0-beta.17/Orb-0.1.0-beta.17.dmg" length="3552257" type="application/octet-stream" sparkle:edSignature="3oAImLgRxrmUTDwDy8bOocw5SfLlQtkH2x3y6+4+1lgxkc/DhBgmL7yKss9uNTAYZP5vAdRNr7iBmCwk9K/0Bg=="/>
+    </item>
+    <item>
       <title>Orb 0.1.0-beta.16</title>
       <pubDate>Tue, 15 Dec 2026 21:43:31 GMT</pubDate>
       <sparkle:version>202612152141</sparkle:version>
