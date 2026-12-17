@@ -6,6 +6,17 @@
     <description>Updates for Orb</description>
     <language>en</language>
     <item>
+      <title>Orb 0.1.0-beta.19</title>
+      <pubDate>Thu, 17 Dec 2026 04:19:54 GMT</pubDate>
+      <sparkle:version>202612170418</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Choose a project from the menu bar before you record, or connect a folder in Projects. You can also link an existing recording.</p>
+<p>Continue in ChatGPT opens a draft in the project folder with a guide to your recording. Choose automatic opening, Control–Option–G, or Stay in Orb for each project. You decide when to send.</p>
+<p>In interactive recordings, you can optionally share recent local Codex or Claude Code chat excerpts with the voice assistant. Excerpt sharing starts off.</p>]]></description>
+      <enclosure url="https://github.com/nicolaerusan/orb-releases/releases/download/v0.1.0-beta.19/Orb-0.1.0-beta.19.dmg" length="4856587" type="application/octet-stream" sparkle:edSignature="SfiEReAJwWX5mW6muuA+KDrB8G0/BlgFqjvVzgqMUsC7nTCN6UZD4IivLhFTGL1lFT6I2UH9rHfN0KokH+T0Bw=="/>
+    </item>
+    <item>
       <title>Orb 0.1.0-beta.18</title>
       <pubDate>Wed, 16 Dec 2026 02:34:14 GMT</pubDate>
       <sparkle:version>202612160232</sparkle:version>
