@@ -6,6 +6,15 @@
     <description>Updates for Orb</description>
     <language>en</language>
     <item>
+      <title>Orb 0.1.0-beta.20</title>
+      <pubDate>Thu, 17 Dec 2026 20:36:29 GMT</pubDate>
+      <sparkle:version>202612172034</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Turn on <strong>Camera</strong> before recording to include yourself in the saved video and shared copies. Drag the circular preview anywhere on the recorded display. Camera starts off for each new take and works independently of the microphone.</p>]]></description>
+      <enclosure url="https://github.com/nicolaerusan/orb-releases/releases/download/v0.1.0-beta.20/Orb-0.1.0-beta.20.dmg" length="4881560" type="application/octet-stream" sparkle:edSignature="bQMlK8alpKfSxW+aM6mCvQRSD/jIqZjY/NMGfLJcJ0a/0i8rGPyb63YmHOvs7VUuwp1sFQcr2DOo/cIfKe5UDA=="/>
+    </item>
+    <item>
       <title>Orb 0.1.0-beta.19</title>
       <pubDate>Thu, 17 Dec 2026 04:19:54 GMT</pubDate>
       <sparkle:version>202612170418</sparkle:version>
