@@ -6,6 +6,21 @@
     <description>Updates for Orb</description>
     <language>en</language>
     <item>
+      <title>Orb 0.1.0-beta.22</title>
+      <pubDate>Fri, 18 Dec 2026 06:46:34 GMT</pubDate>
+      <sparkle:version>202612180645</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.22</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Faster feedback in interactive recordings</h3>
+<ul>
+<li>Orb can spot a change on a small button sooner and move on to the next step without waiting for the whole screen to change.</li>
+<li>With screen sharing, pointing and computer use enabled, try asking “Where is the Export button?” Orb can outline a uniquely named, visible button locally without pressing it.</li>
+<li>Orb prepares app controls while you speak and checks the target again before clicking. If you change your request while Orb is deciding, it drops the outdated action.</li>
+<li>Pausing cancels pending lookups and queued steps. After you resume, Orb waits for a fresh screen image.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/nicolaerusan/orb-releases/releases/download/v0.1.0-beta.22/Orb-0.1.0-beta.22.dmg" length="4937091" type="application/octet-stream" sparkle:edSignature="8jFcEbDgkj0wN3qLBHkKsWpyWLadOOr8ok875BTYv8rLgeAf9RpfBgt1FRssOsT6VLX5/SWj2sE9aReQpC/2DA=="/>
+    </item>
+    <item>
       <title>Orb 0.1.0-beta.21</title>
       <pubDate>Fri, 18 Dec 2026 05:11:24 GMT</pubDate>
       <sparkle:version>202612180509</sparkle:version>
