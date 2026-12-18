@@ -6,6 +6,15 @@
     <description>Updates for Orb</description>
     <language>en</language>
     <item>
+      <title>Orb 0.1.0-beta.21</title>
+      <pubDate>Fri, 18 Dec 2026 05:11:24 GMT</pubDate>
+      <sparkle:version>202612180509</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.21</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Pause and resume from the recording bar. The timer stops while paused, and the saved video skips the break. Turn Camera on or off during recording, or choose while paused whether it should come on when you resume. Camera starts off for each new take.</p>]]></description>
+      <enclosure url="https://github.com/nicolaerusan/orb-releases/releases/download/v0.1.0-beta.21/Orb-0.1.0-beta.21.dmg" length="4914163" type="application/octet-stream" sparkle:edSignature="DUuxpan4DOZaOgCoyD2irY1Rpp3WWthFKNdVHAPFCPeqkCdlkdIoQM0STAV3YLa/qsdPFIeI16aKX9z0D9xeAQ=="/>
+    </item>
+    <item>
       <title>Orb 0.1.0-beta.20</title>
       <pubDate>Thu, 17 Dec 2026 20:36:29 GMT</pubDate>
       <sparkle:version>202612172034</sparkle:version>
