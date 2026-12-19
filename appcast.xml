@@ -6,6 +6,15 @@
     <description>Updates for Orb</description>
     <language>en</language>
     <item>
+      <title>Orb 0.1.0-beta.24</title>
+      <pubDate>Sat, 19 Dec 2026 17:54:59 GMT</pubDate>
+      <sparkle:version>202612191753</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.24</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Sessions are back to one line each, so you can see more recordings at a glance. Hover over a title to see the summary, date, time, duration, and up to two screenshots.</p>]]></description>
+      <enclosure url="https://github.com/nicolaerusan/orb-releases/releases/download/v0.1.0-beta.24/Orb-0.1.0-beta.24.dmg" length="4977495" type="application/octet-stream" sparkle:edSignature="B6yUXHHTmj0Ld+yFdkdWB7WGshrOUTlxYtzVBHk+ylMH/tubuodpfADfwDbR5wguqPJ+AmrvJNjvOt10ypOiCQ=="/>
+    </item>
+    <item>
       <title>Orb 0.1.0-beta.23</title>
       <pubDate>Sat, 19 Dec 2026 15:29:48 GMT</pubDate>
       <sparkle:version>202612191527</sparkle:version>
