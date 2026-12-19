@@ -6,6 +6,15 @@
     <description>Updates for Orb</description>
     <language>en</language>
     <item>
+      <title>Orb 0.1.0-beta.25</title>
+      <pubDate>Sat, 19 Dec 2026 20:39:16 GMT</pubDate>
+      <sparkle:version>202612192037</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.25</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Hover over the small buttons beside Copy agent prompt to see what each one does. The link tooltip tells you who can open the recording, and the cloud tooltip shows upload progress or explains how to retry.</p>]]></description>
+      <enclosure url="https://github.com/nicolaerusan/orb-releases/releases/download/v0.1.0-beta.25/Orb-0.1.0-beta.25.dmg" length="5085641" type="application/octet-stream" sparkle:edSignature="jgtS14g+O91v+em2bBu5Gm5qR/7ArYaTAtq4E0dtzUKHALUwLlx+cDcUk5EKB7PHzExCqJHYJszZ5Vx+B4xIAw=="/>
+    </item>
+    <item>
       <title>Orb 0.1.0-beta.24</title>
       <pubDate>Sat, 19 Dec 2026 17:54:59 GMT</pubDate>
       <sparkle:version>202612191753</sparkle:version>
