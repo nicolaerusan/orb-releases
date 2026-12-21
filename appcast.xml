@@ -6,6 +6,20 @@
     <description>Updates for Orb</description>
     <language>en</language>
     <item>
+      <title>Orb 0.1.0-beta.27</title>
+      <pubDate>Mon, 21 Dec 2026 22:01:34 GMT</pubDate>
+      <sparkle:version>202612212200</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.27</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Faster, more reliable scrolling in Interactive mode</h3>
+<ul>
+<li>Say “scroll down” or “scroll up a little” with the pointer over the pane you want to move. Orb skips an extra delay when the pointer is already in place.</li>
+<li>Silent Action checks the direction of movement when macOS exposes the scrollbar. If the pane stays still or moves the wrong way, Orb stops and tells you it could not verify the scroll.</li>
+<li>When the app provides no readable scrollbar, Silent Action shows “Scroll sent” for direct commands.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/nicolaerusan/orb-releases/releases/download/v0.1.0-beta.27/Orb-0.1.0-beta.27.dmg" length="15588958" type="application/octet-stream" sparkle:edSignature="FE/qFYr02jfvjrAsMqwdg9B0+aLJep13tSOOEGR+9a2Cj86WN7NtGQtpx+7SB0JpBSDWeg4NOtJpA4y+G3QRBw=="/>
+    </item>
+    <item>
       <title>Orb 0.1.0-beta.26</title>
       <pubDate>Mon, 21 Dec 2026 16:28:14 GMT</pubDate>
       <sparkle:version>202612211626</sparkle:version>
