@@ -6,6 +6,22 @@
     <description>Updates for Orb</description>
     <language>en</language>
     <item>
+      <title>Orb 0.1.0-beta.26</title>
+      <pubDate>Mon, 21 Dec 2026 16:28:14 GMT</pubDate>
+      <sparkle:version>202612211626</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.26</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Faster voice commands in Interactive mode</h3>
+<ul>
+<li>Turn on <strong>Silent Action</strong> in Settings → Interactive mode, or use the speaker button during a recording. Orb keeps listening and shows replies on the recording bar. Tap the caption to read the full reply.</li>
+<li>With computer use enabled, try “scroll down a little bit,” “next field,” or “go one tab to the right” in a supported browser. Short commands can run locally when an English speech model is installed on your Mac.</li>
+<li>New speech can interrupt a pending action. Orb also handles more corrections, clarifies uncertain app names, and checks that the target is still current.</li>
+<li>Interactive now uses WebRTC with an optional live video stream. Screen sharing, continuous video and computer use follow your existing settings.</li>
+</ul>
+<p>Silent Action mutes the assistant’s voice. The Interactive session stays connected and continues to use your OpenAI API account. Pause the assistant to stop sharing audio and screen context.</p>]]></description>
+      <enclosure url="https://github.com/nicolaerusan/orb-releases/releases/download/v0.1.0-beta.26/Orb-0.1.0-beta.26.dmg" length="15595429" type="application/octet-stream" sparkle:edSignature="BCwWIjO5bUGfKcfMbZbjpvj0vuy2/E4FMRVvXMpm4L8xdZncAGTzHtjq1hKG78Sn9g7AkcW1p08BCL8w7BJOAg=="/>
+    </item>
+    <item>
       <title>Orb 0.1.0-beta.25</title>
       <pubDate>Sat, 19 Dec 2026 20:39:16 GMT</pubDate>
       <sparkle:version>202612192037</sparkle:version>
