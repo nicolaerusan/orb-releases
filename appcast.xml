@@ -6,6 +6,16 @@
     <description>Updates for Orb</description>
     <language>en</language>
     <item>
+      <title>Orb 0.1.0-beta.28</title>
+      <pubDate>Mon, 21 Dec 2026 22:05:58 GMT</pubDate>
+      <sparkle:version>202612212203</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.28</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>With Upload to cloud on, Orb now uploads video privately as you record. Stop &amp; Save opens your private link, and playback can start while the transcript, summary, and screenshots are still being prepared.</p>
+<p>Restart and Discard cancel the unfinished upload without creating a link. If your connection drops, your local recording stays on your Mac and you can retry.</p>]]></description>
+      <enclosure url="https://github.com/nicolaerusan/orb-releases/releases/download/v0.1.0-beta.28/Orb-0.1.0-beta.28.dmg" length="15695190" type="application/octet-stream" sparkle:edSignature="eGnLCVq4t8wR3w2Qxcs2rFjRIFyKjD9Fow3xrppfhkEwzqGAL41PQaQ086xOPD4xIolhJoxavqsX4FsFLQWbCA=="/>
+    </item>
+    <item>
       <title>Orb 0.1.0-beta.27</title>
       <pubDate>Mon, 21 Dec 2026 22:01:34 GMT</pubDate>
       <sparkle:version>202612212200</sparkle:version>
