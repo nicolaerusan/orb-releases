@@ -6,6 +6,15 @@
     <description>Updates for Orb</description>
     <language>en</language>
     <item>
+      <title>Orb 0.1.0-beta.29</title>
+      <pubDate>Tue, 22 Dec 2026 12:02:34 GMT</pubDate>
+      <sparkle:version>202612221156</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.29</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Copy the agent prompt as soon as you stop recording. Orb now prepares the transcript and reads screen text on your Mac while you record, so there’s less to wait for afterward. Private cloud uploads can send several video parts at once, and the recording page shows playback and supporting details as they become available.</p>]]></description>
+      <enclosure url="https://github.com/nicolaerusan/orb-releases/releases/download/v0.1.0-beta.29/Orb-0.1.0-beta.29.dmg" length="15712797" type="application/octet-stream" sparkle:edSignature="3aXt3Zf4eg5F3VpRXdxuqNzBakF4Zj9VA0vhYce7DgsneTOk64Cgh3DfSM50oJup/w2q7q53baiAqcdeAmF5DQ=="/>
+    </item>
+    <item>
       <title>Orb 0.1.0-beta.28</title>
       <pubDate>Mon, 21 Dec 2026 22:05:58 GMT</pubDate>
       <sparkle:version>202612212203</sparkle:version>
