@@ -6,6 +6,16 @@
     <description>Updates for Orb</description>
     <language>en</language>
     <item>
+      <title>Orb 0.1.0-beta.30</title>
+      <pubDate>Thu, 24 Dec 2026 12:28:53 GMT</pubDate>
+      <sparkle:version>202612241226</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.30</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>On Mac, <strong>Copy agent prompt</strong> now always points to the recording’s local START.md file, even after you share a cloud link. You can still copy a cloud prompt from the browser.</p>
+<p>We removed the “Local files ready” message from the recording view and the prompt notification. To open the recording folder, choose <strong>⋯ → Show in Finder</strong>.</p>]]></description>
+      <enclosure url="https://github.com/nicolaerusan/orb-releases/releases/download/v0.1.0-beta.30/Orb-0.1.0-beta.30.dmg" length="15707826" type="application/octet-stream" sparkle:edSignature="4/KftiZwg4mfKRA4G4BUpkV/zNkuab/oBhKQ4sON/NqECNaCHkjoHOjjlNopS4F28lNdgReMVzlhB2A6ILZfCQ=="/>
+    </item>
+    <item>
       <title>Orb 0.1.0-beta.29</title>
       <pubDate>Tue, 22 Dec 2026 12:02:34 GMT</pubDate>
       <sparkle:version>202612221156</sparkle:version>
