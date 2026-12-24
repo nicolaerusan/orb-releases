@@ -6,6 +6,16 @@
     <description>Updates for Orb</description>
     <language>en</language>
     <item>
+      <title>Orb 0.1.0-beta.31</title>
+      <pubDate>Thu, 24 Dec 2026 12:51:39 GMT</pubDate>
+      <sparkle:version>202612241249</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.31</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Silent Action now keeps the beginning of short commands on your Mac while it connects. Requests like “Hey, can you open Notes?” work even when dictation adds a question mark.</p>
+<p>When Orb hears a name close to an installed app, it can ask for confirmation in the recording bar. Say yes to open the suggested app or no to cancel. A delayed transcript of the same words no longer replaces the question.</p>]]></description>
+      <enclosure url="https://github.com/nicolaerusan/orb-releases/releases/download/v0.1.0-beta.31/Orb-0.1.0-beta.31.dmg" length="15703891" type="application/octet-stream" sparkle:edSignature="a7wdPpsZUPqB/xx09aSe/tQVZmH803uBl7kfU8Evgg92x4PmAEomJJygufNJXpKePkElEdsldVwGqKNbnfomDA=="/>
+    </item>
+    <item>
       <title>Orb 0.1.0-beta.30</title>
       <pubDate>Thu, 24 Dec 2026 12:28:53 GMT</pubDate>
       <sparkle:version>202612241226</sparkle:version>
